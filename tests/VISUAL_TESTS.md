@@ -58,7 +58,7 @@ After `ci/ci-setup.sh build-libcupsfilters` and `make test-autopkgtest V=1`:
    - Renders page 1 to opaque RGB PNG (`gs -sDEVICE=png16m -r150`) and fails if
      dimensions differ from the reference or if `min(full_ssim, content_crop_ssim) < 0.98`.
    - Writes `visual_test_report.json` and `visual_test_report.html`.
-4. **Run `OpenPrinting/go-mfp-test`** (pinned at commit `1c7d0add57f83333c1331ca7728bc29392eb3adb`):
+4. **Run `OpenPrinting/go-mfp-test`** (pinned at commit `094673f6a921a75e119be7a3c7f3f1d9c49dff3e`):
    - Starts `cupsd` (`sudo service cups start || sudo cupsd`).
    - Builds `mfp-test` from the pinned `go-mfp-test` commit and runs it with
      `Kyocera-ECOSYS-M2040dn.py --quick`, writing `mfp-test-report.json`.
